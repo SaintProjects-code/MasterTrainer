@@ -1,0 +1,15 @@
+extends Node
+
+signal turn_started(player_index: int)
+signal dice_rolled(result: int)
+signal space_landed(player_index: int, space_type: int, space_index: int)
+signal catch_attempted(player_index: int, pokemon: Dictionary)
+signal catch_result(success: bool, pokemon: Dictionary)
+signal battle_started(attacker_index: int, defender_index: int)
+signal battle_ended(winner_index: int)
+signal elite_four_challenge(player_index: int, trainer_index: int)
+signal elite_four_result(player_index: int, won: bool)
+signal gary_challenge(player_index: int)
+signal game_won(player_index: int)
+signal item_gained(player_index: int, item: String)
+signal popup_closed()

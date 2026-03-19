@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://playertoken"]
+
+[ext_resource type="Script" path="res://Scenes/Board/PlayerToken.gd" id="1"]
+
+[node name="PlayerToken" type="Node2D"]
+script = ExtResource("1")
